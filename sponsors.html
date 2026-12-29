@@ -1,314 +1,227 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sponsorship opportunities for the 2027 British and Irish Physics Societies QUIRK+ Conference.">
     <title>Quirk+ | Partner With Us</title>
-    
     <link rel="icon" type="image/png" href="assets/Logos/QUIRK_COLOUR.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Specific styles for the Sponsorship Page -->
-    <style>
-        .prospectus-section {
-            margin-bottom: 3.5rem;
-        }
-        .prospectus-section p {
-            font-size: 1.05rem;
-            line-height: 1.8;
-            color: #333;
-        }
 
-        /* Floating Image Styles */
-        .sponsor-image-right {
-            float: right;
-            width: 350px;
-            margin: 0 0 1.5rem 2rem;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-        }
-        .sponsor-image-left {
-            float: left;
-            width: 350px;
-            margin: 0.5rem 2rem 1.5rem 0;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-        }
-        .clearfix::after {
-            content: "";
-            clear: both;
-            display: table;
-        }
-        @media (max-width: 768px) {
-            .sponsor-image-right, .sponsor-image-left {
-                float: none;
-                width: 100%;
-                margin: 1rem 0;
-            }
-        }
-        
-        /* Pricing Tier Grid */
-        .tier-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 2.5rem;
-        }
-        
-        .tier-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-top: 4px solid var(--brand-main);
-            padding: 2.5rem 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            border-radius: 4px;
-            display: flex;
-            flex-direction: column;
-        }
-        
-        /* Highlighting the top tier */
-        .tier-card.headline {
-            border-top-color: #d4af37; /* Premium Gold */
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            transform: translateY(-5px); /* Lifts it slightly off the page */
-        }
-        
-        .tier-card h3 {
-            margin-top: 0;
-            font-size: 1.5rem;
-            color: var(--brand-dark);
-            margin-bottom: 0.2rem;
-        }
-        
-        .tier-price {
-            font-size: 2rem;
-            font-weight: bold;
-            color: var(--brand-main);
-            margin-bottom: 0.5rem;
-        }
-        
-        .tier-limit {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: #64748b;
-            margin-bottom: 1.5rem;
-            font-weight: bold;
-        }
-        
-        .tier-card .pitch {
-            font-style: italic;
-            color: #475569;
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 1.5rem;
-        }
-        
-        .tier-features {
-            list-style-type: none;
-            padding: 0;
-            margin: 0;
-            flex-grow: 1;
-        }
-        
-        .tier-features li {
-            position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-            line-height: 1.5;
-        }
-        
-        .tier-features li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            top: 0;
-            color: var(--brand-accent);
-            font-weight: bold;
-        }
-
-        .cta-button {
-            display: inline-block;
-            background-color: var(--brand-main);
-            color: white !important;
-            padding: 1rem 2rem;
-            text-decoration: none !important;
-            font-weight: bold;
-            border-radius: 4px;
-            margin-top: 2rem;
-            transition: background-color 0.2s ease;
-        }
-        
-        .cta-button:hover {
-            background-color: var(--brand-dark);
-        }
-    </style>
-</head>
-<body>
-
-    <header>
-        <div class="header-content">
-            <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="header-logo">
-            
-            <div class="header-titles">
-                <h1>Quirk+ Physics Conference</h1>
-                <p class="subtitle">Organised by students, for students</p>
-                <p class="lead">A national undergraduate physics conference for the UK and Ireland</p>
-            </div>
-        </div>
-        
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Home</a>
-            <a href="programme.html">About Us</a>
-            <a href="speakers.html">Speakers</a>
-            <a href="sponsors.html" class="active">Partner with Us</a>
-            <a href="gallery.html">Past Editions</a>
-            <a href="faq.html">FAQ</a>
-        </nav>
-        <!-- Open Graph / Social Media Meta Tags -->
+    <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="Quirk+ Physics Conference 2027">
     <meta property="og:description" content="The UK and Ireland's largest student-led undergraduate physics conference. Join 1,000+ delegates in London.">
     <meta property="og:image" content="https://quirkplus.co.uk/assets/images/quirkgroup_2.png">
     <meta property="og:url" content="https://quirkplus.co.uk/">
     <meta property="og:type" content="website">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html" aria-label="Quirk+ Physics Conference, home">
+                <img src="assets/Logos/QUIRK_COLOUR.png" alt="Quirk+ Logo" class="header-logo">
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="programme.html">About Us</a>
+                <a href="speakers.html">Speakers</a>
+                <a href="sponsors.html" aria-current="page">Partner with Us</a>
+                <a href="gallery.html">Past Editions</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+                <a class="nav-cta" href="https://cmt3.research.microsoft.com/QUIRK2027/" target="_blank" rel="noopener noreferrer">Submit Abstract</a>
+            </nav>
+        </div>
+        <div class="colour-rule" aria-hidden="true"><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-yellow"></span></div>
     </header>
-
-    <main>
-        <section class="prospectus-section clearfix">
-            <h2>Partner with us</h2>
-            
-            <img src="assets/images/grande_salle.JPG" alt="Networking at the Quirk+ Conference" class="sponsor-image-right">
-            
-            <div class="abstract">
-                <p>The 2027 QUIRK+ Conference represents the largest student-led gathering of undergraduate physics talent in Europe. Anticipating over 1,000 attendees from more than 20 elite universities, this event offers industry leaders an unprecedented, centralised pipeline to the sharpest analytical minds, problem-solvers, and future innovators in the region.</p>
+    <div class="page-head">
+        <div class="wrap">
+            <p class="page-name">Partner with Us</p>
+            <h1>Quirk+ Physics Conference</h1>
+            <p class="subtitle">Organised by students, for students</p>
+            <p class="lead">A national undergraduate physics conference for the UK and Ireland</p>
+        </div>
+    </div>
+    <main id="main">
+        <section class="prospectus-section">
+            <div class="wrap split">
+                <div>
+                    <div class="section-head"><h2>Partner with us</h2></div>
+                    <div class="abstract prose">
+                        <p>The 2027 QUIRK+ Conference represents the largest student-led gathering of undergraduate physics talent in Europe. Anticipating over 1,000 attendees from more than 20 elite universities, this event offers industry leaders an unprecedented, centralised pipeline to the sharpest analytical minds, problem-solvers, and future innovators in the region.</p>
+                    </div>
+                    <div class="prose">
+                        <p>We do not just offer logo placement; QUIRK+ offers direct access to the next generation of quantitative engineers and physicists.</p>
+                    </div>
+                </div>
+                <figure class="figure">
+                    <img src="assets/images/grande_salle.JPG" alt="Networking at the Quirk+ Conference">
+                </figure>
             </div>
-            
-            <p>We do not just offer logo placement; QUIRK+ offers direct access to the next generation of quantitative engineers and physicists.</p>
-        </section>
-
-        <section class="prospectus-section clearfix">
-            <h2>Why partner with us?</h2>
-            
-            <img src="assets/images/quantinuum_talk.JPG" alt="A sponsor workshop by Quantinuum" class="sponsor-image-left">
-            <img src="assets/images/IOP_TALK.JPG" alt="A sponsor workshop by IOP" class="sponsor-image-left">
-            
-            <p>Physics graduates are aggressively recruited across sectors because of their rigorous mathematical foundations and complex problem-solving capabilities. By partnering with us, you bypass traditional, fragmented university career fairs and directly engage a highly concentrated, pre-screened pool of top-tier talent.</p>
-            
-            <p><strong>Our delegates are actively seeking careers in:</strong></p>
-            <ul class="academic-list">
-                <li><strong>Quantitative Finance:</strong> Algorithm design, risk analysis, and data modelling.</li>
-                <li><strong>Deep Tech & Artificial Intelligence:</strong> Machine learning, quantum computing, and software engineering.</li>
-                <li><strong>Aerospace & Advanced Engineering:</strong> Fluid dynamics, materials science, and defence.</li>
-                <li><strong>Strategic Consulting:</strong> Complex data analysis and logical framework structuring.</li>
-            </ul>
-        </section>
-
-        <section class="prospectus-section clearfix">
-            <h2>The VIP Dinner</h2>
-            
-            <img src="assets/images/dinner_cinematic.JPG" alt="The Quirk+ VIP Dinner" class="sponsor-image-right">
-            <img src="assets/images/meuf_homme_pinard.png" alt="The Quirk+ VIP Dinner 1" class="sponsor-image-left">
-            
-            <p> </p>
-            <p>The crown jewel of the 2027 conference is our exclusive, invitation-only VIP Dinner, hosted at a premier historic venue in the UK.</p>
-            <p>Hosting over 100 of our brightest delegates, keynote speakers, and headline sponsors, this evening is designed for high-level, focused networking. In alignment with our commitment to inclusivity and professional standards, this is a fully alcohol-free event, ensuring a sharply focused environment dedicated entirely to career development and meaningful professional discourse.</p>
         </section>
 
         <section class="prospectus-section">
-            <h2>2027 Sponsorship Packages</h2>
-            
-            <div class="tier-grid">
-                
-                <!-- Headline Tier -->
-                <div class="tier-card headline">
-                    <h3>Headline Tier</h3>
-                    <div class="tier-price">£8,000</div>
-                    <div class="tier-limit">Limit: 2 Sponsors</div>
-                    <div class="pitch">Exclusive underwriting of the VIP Dinner.</div>
-                    <ul class="tier-features">
-                        <li><strong>Dinner Keynote:</strong> A keynote address to our 100+ VIPs at the Annual Dinner.</li>
-                        <li><strong>Dedicated Presentation Slot:</strong> A 60-minute workshop or lecture slot during the main daytime conference schedule.</li>
-                        <li><strong>Premier Exhibition Space:</strong> A double-sized, prime-location booth in the main conference networking hall.</li>
-                        <li><strong>First-Access Talent Book:</strong> Receive the complete digital CV book of all attendees.</li>
-                        <li><strong>Brand Dominance:</strong> Top-tier logo placement on all main stage banners, menus, and digital communications.</li>
-                    </ul>
+            <div class="wrap split reverse">
+                <div class="figure-stack">
+                    <figure class="figure">
+                        <img src="assets/images/quantinuum_talk.JPG" alt="A sponsor workshop by Quantinuum">
+                    </figure>
+                    <figure class="figure">
+                        <img src="assets/images/IOP_TALK.JPG" alt="A sponsor workshop by IOP">
+                    </figure>
                 </div>
+                <div>
+                    <div class="section-head"><h2>Why partner with us?</h2></div>
+                    <div class="prose">
+                        <p>Physics graduates are aggressively recruited across sectors because of their rigorous mathematical foundations and complex problem-solving capabilities. By partnering with us, you bypass traditional, fragmented university career fairs and directly engage a highly concentrated, pre-screened pool of top-tier talent.</p>
 
-                <!-- Gold Tier -->
-                <div class="tier-card">
-                    <h3>Gold Tier</h3>
-                    <div class="tier-price">£4,000</div>
-                    <div class="tier-limit">Limited Availability</div>
-                    <div class="pitch">For firms looking to actively demonstrate their technology or company culture.</div>
-                    <ul class="tier-features">
-                        <li><strong>Dedicated Presentation Slot:</strong> A 60-minute workshop or lecture slot during the main daytime conference schedule.</li>
-                        <li><strong>Premium Exhibition Space:</strong> A centrally located booth in the networking hall.</li>
-                        <li><strong>Talent Book Access:</strong> Receive the attendee CV book on the day of the conference.</li>
-                        <li><strong>Prominent Branding:</strong> Logo placement on the website, secondary physical banners, and social media shoutouts.</li>
-                    </ul>
+                        <p><strong>Our delegates are actively seeking careers in:</strong></p>
+                        <ul class="plain-list academic-list">
+                            <li><strong>Quantitative Finance:</strong> Algorithm design, risk analysis, and data modelling.</li>
+                            <li><strong>Deep Tech &amp; Artificial Intelligence:</strong> Machine learning, quantum computing, and software engineering.</li>
+                            <li><strong>Aerospace &amp; Advanced Engineering:</strong> Fluid dynamics, materials science, and defence.</li>
+                            <li><strong>Strategic Consulting:</strong> Complex data analysis and logical framework structuring.</li>
+                        </ul>
+                    </div>
                 </div>
-
-                <!-- Silver Tier -->
-                <div class="tier-card">
-                    <h3>Silver Tier</h3>
-                    <div class="tier-price">£2,000</div>
-                    <div class="tier-limit">Standard Corporate</div>
-                    <div class="pitch">The standard corporate recruitment package.</div>
-                    <ul class="tier-features">
-                        <li><strong>Exhibition Space:</strong> A standard booth in the main conference networking hall for two days.</li>
-                        <li><strong>Talent Book Access:</strong> Receive the attendee CV book post-conference.</li>
-                        <li><strong>Core Branding:</strong> Logo placement on the website, general sponsor banners, and official QUIRK+ programme.</li>
-                    </ul>
-                </div>
-                
-                <!-- Bronze Tier -->
-                <div class="tier-card">
-                    <h3>Bronze Tier</h3>
-                    <div class="tier-price">£1,000</div>
-                    <div class="tier-limit">Basic Corporate</div>
-                    <div class="pitch">The basic corporate recruitment package.</div>
-                    <ul class="tier-features">
-                        <li><strong>Exhibition Space:</strong> A standard booth in the main conference networking hall for one day.</li>
-                        <li><strong>Core Branding:</strong> Logo placement on the website and general sponsor banners.</li>
-                    </ul>
-                </div>
-
-                <!-- Academic Tier -->
-                <div class="tier-card">
-                    <h3>Academic Partner</h3>
-                    <div class="tier-price">£800</div>
-                    <div class="tier-limit">Universities Only</div>
-                    <div class="pitch">Restricted exclusively to University Departments and Academic Institutions.</div>
-                    <ul class="tier-features">
-                        <li><strong>Exhibition Space:</strong> A dedicated table in the networking hall to recruit top-performing undergraduates for Master's and PhD programs.</li>
-                        <li><strong>Academic Branding:</strong> Logo placement on the website's academic partner board.</li>
-                    </ul>
-                </div>
-
             </div>
+        </section>
 
-            <div style="text-align: center;">
-                <a href="mailto:info@quirkplus.co.uk?subject=2027%20Sponsorship%20Inquiry" class="cta-button">Contact Us to Secure Your Package</a>
+        <section class="prospectus-section">
+            <div class="wrap">
+                <div class="section-head"><h2>The VIP Dinner</h2></div>
+                <div class="split">
+                    <div class="prose">
+                        <p>The crown jewel of the 2027 conference is our exclusive, invitation-only VIP Dinner, hosted at a premier historic venue in the UK.</p>
+                        <p>Hosting over 100 of our brightest delegates, keynote speakers, and headline sponsors, this evening is designed for high-level, focused networking. In alignment with our commitment to inclusivity and professional standards, this is a fully alcohol-free event, ensuring a sharply focused environment dedicated entirely to career development and meaningful professional discourse.</p>
+                    </div>
+                    <div class="figure-stack">
+                        <figure class="figure">
+                            <img src="assets/images/dinner_cinematic.JPG" alt="The Quirk+ VIP Dinner">
+                        </figure>
+                        <figure class="figure">
+                            <img src="assets/images/meuf_homme_pinard.png" alt="The Quirk+ VIP Dinner 1">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="prospectus-section">
+            <div class="wrap">
+                <div class="section-head"><h2>2027 Sponsorship Packages</h2></div>
+
+                <div class="tier-grid">
+
+                    <!-- Headline Tier -->
+                    <div class="tier-card headline">
+                        <h3>Headline Tier</h3>
+                        <div class="tier-price">&pound;2,000</div>
+                        <div class="tier-limit">Limit: 2 Sponsors</div>
+                        <div class="pitch">Exclusive underwriting of the VIP Dinner.</div>
+                        <ul class="tier-features">
+                            <li><strong>Dinner Keynote:</strong> A keynote address to our 100+ VIPs at the Annual Dinner.</li>
+                            <li><strong>Dedicated Presentation Slot:</strong> A 60-minute workshop or lecture slot during the main daytime conference schedule.</li>
+                            <li><strong>Premier Exhibition Space:</strong> A double-sized, prime-location booth in the main conference networking hall.</li>
+                            <li><strong>First-Access Talent Book:</strong> Receive the complete digital CV book of all attendees.</li>
+                            <li><strong>Brand Dominance:</strong> Top-tier logo placement on all main stage banners, menus, and digital communications.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Gold Tier -->
+                    <div class="tier-card">
+                        <h3>Gold Tier</h3>
+                        <div class="tier-price">&pound;1,000</div>
+                        <div class="tier-limit">Limited Availability</div>
+                        <div class="pitch">For firms looking to actively demonstrate their technology or company culture.</div>
+                        <ul class="tier-features">
+                            <li><strong>Dedicated Presentation Slot:</strong> A 60-minute workshop or lecture slot during the main daytime conference schedule.</li>
+                            <li><strong>Premium Exhibition Space:</strong> A centrally located booth in the networking hall.</li>
+                            <li><strong>Talent Book Access:</strong> Receive the attendee CV book on the day of the conference.</li>
+                            <li><strong>Prominent Branding:</strong> Logo placement on the website, secondary physical banners, and social media shoutouts.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Silver Tier -->
+                    <div class="tier-card">
+                        <h3>Silver Tier</h3>
+                        <div class="tier-price">&pound;500</div>
+                        <div class="tier-limit">Standard Corporate</div>
+                        <div class="pitch">The standard corporate recruitment package.</div>
+                        <ul class="tier-features">
+                            <li><strong>Exhibition Space:</strong> A standard booth in the main conference networking hall for two days.</li>
+                            <li><strong>Talent Book Access:</strong> Receive the attendee CV book post-conference.</li>
+                            <li><strong>Core Branding:</strong> Logo placement on the website, general sponsor banners, and official QUIRK+ programme.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Bronze Tier -->
+                    <div class="tier-card">
+                        <h3>Bronze Tier</h3>
+                        <div class="tier-price">&pound;300</div>
+                        <div class="tier-limit">Basic Corporate</div>
+                        <div class="pitch">The basic corporate recruitment package.</div>
+                        <ul class="tier-features">
+                            <li><strong>Exhibition Space:</strong> A standard booth in the main conference networking hall for one day.</li>
+                            <li><strong>Core Branding:</strong> Logo placement on the website and general sponsor banners.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Academic Tier -->
+                    <div class="tier-card">
+                        <h3>Academic Partner</h3>
+                        <div class="tier-price">&pound;150</div>
+                        <div class="tier-limit">Universities Only</div>
+                        <div class="pitch">Restricted exclusively to University Departments and Academic Institutions.</div>
+                        <ul class="tier-features">
+                            <li><strong>Exhibition Space:</strong> A dedicated table in the networking hall to recruit top-performing undergraduates for Master's and PhD programs.</li>
+                            <li><strong>Academic Branding:</strong> Logo placement on the website's academic partner board.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="cta-block">
+                    <a href="mailto:info@quirkplus.co.uk?subject=2027%20Sponsorship%20Inquiry" class="btn">Contact Us to Secure Your Package</a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="contact-info">
-            <strong>Contact:</strong> <a href="mailto:info@quirkplus.co.uk">info@quirkplus.co.uk</a> <span class="divider">|</span> 
-            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/quirk-plus/" target="_blank" rel="noopener noreferrer">Quirk+ Official</a>
-        </div>
-        
-        <div class="footer-legal">
-            <p>© 2026 British and Irish Physics Societies. Organised collaboratively by participating universities.</p>
-            <p class="disclaimer"><strong>Disclaimer:</strong>BIPS is a voluntary unincorporated association. It is expressly understood that membership belongs solely to the student society, and BIPS claims no legal or administrative affiliation with the parent universities themselves.</p>
+    <footer class="site-footer">
+        <div class="colour-rule" aria-hidden="true"><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-yellow"></span></div>
+        <div class="wrap">
+            <div class="footer-top">
+                <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="footer-logo">
+                <div class="contact-info">
+                    <span class="contact-item"><strong>Contact:</strong> <a href="mailto:info@quirkplus.co.uk">info@quirkplus.co.uk</a></span> <span class="divider">|</span>
+                    <span class="contact-item"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/quirk-plus/" target="_blank" rel="noopener noreferrer">Quirk+ Official</a></span>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <a href="index.html">Home</a>
+                <a href="programme.html">About Us</a>
+                <a href="speakers.html">Speakers</a>
+                <a href="sponsors.html">Partner with Us</a>
+                <a href="gallery.html">Past Editions</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="footer-legal">
+                <p>&copy; 2026 British and Irish Physics Societies. Organised collaboratively by participating universities.</p>
+                <p class="disclaimer"><strong>Disclaimer:</strong> BIPS is a voluntary unincorporated association. It is expressly understood that membership belongs solely to the student society, and BIPS claims no legal or administrative affiliation with the parent universities themselves.</p>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js" defer></script>
 </body>
 </html>

@@ -1,274 +1,212 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="The history and participating institutions of the Quirk+ Physics Conference.">
     <title>Quirk+ | About Us</title>
-    
     <link rel="icon" type="image/png" href="assets/Logos/QUIRK_COLOUR.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Specific styles for the universities directory layout and history section -->
-    <style>
-        .directory-section {
-            margin-bottom: 2.5rem;
-        }
-        .directory-section h3 {
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 0.5rem;
-            margin-bottom: 1rem;
-            font-size: 1.3rem;
-        }
-        .uni-list {
-            column-count: 1;
-            column-gap: 3rem;
-        }
-        @media (min-width: 768px) {
-            .uni-list.split {
-                column-count: 2;
-            }
-        }
 
-        /* Styles for the new History section */
-        .history-content {
-            font-size: 1.05rem;
-            color: #333;
-            line-height: 1.8;
-            margin-bottom: 3rem;
-        }
-        .history-content p {
-            margin-bottom: 1.5rem;
-        }
-        
-        /* Updated Floating Image Styles to accommodate Captions (<figure>) */
-        .history-image-right {
-            float: right;
-            width: 300px;
-            margin: 0 0 1.5rem 2rem;
-        }
-        .history-image-left {
-            float: left;
-            width: 350px;
-            margin: 0.5rem 2rem 1.5rem 0;
-        }
-        .history-image-right img, .history-image-left img {
-            width: 100%;
-            height: auto;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            display: block;
-        }
-        .history-caption {
-            font-size: 0.85rem;
-            color: #64748b;
-            text-align: center;
-            font-style: italic;
-            margin-top: 0.5rem;
-            line-height: 1.4;
-        }
-
-        /* Clears the floats so text doesn't overlap weirdly on smaller screens */
-        .clearfix::after {
-            content: "";
-            clear: both;
-            display: table;
-        }
-        @media (max-width: 768px) {
-            .history-image-right, .history-image-left {
-                float: none;
-                width: 100%;
-                margin: 1rem 0;
-            }
-        }
-
-        /* Sponsor block fixes */
-        .sponsors-section {
-            text-align: center;
-            padding: 2rem 0;
-            border-top: 1px solid var(--border-color);
-            margin-top: 3rem;
-        }
-        .sponsor-grid {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 3rem;
-            flex-wrap: wrap;
-            margin-top: 1.5rem;
-        }
-        .sponsor-logo {
-            max-width: 250px;
-            height: auto;
-            margin-top: 0;
-            filter: grayscale(100%);
-            opacity: 0.8;
-            transition: all 0.3s ease;
-        }
-        .sponsor-logo:hover {
-            filter: grayscale(0%);
-            opacity: 1;
-        }
-    </style>
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Quirk+ Physics Conference 2027">
+    <meta property="og:description" content="The UK and Ireland's largest student-led undergraduate physics conference. Join 1,000+ delegates in London.">
+    <meta property="og:image" content="https://quirkplus.co.uk/assets/images/quirkgroup_2.png">
+    <meta property="og:url" content="https://quirkplus.co.uk/">
+    <meta property="og:type" content="website">
 </head>
 <body>
-
-    <header>
-        <div class="header-content">
-            <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="header-logo">
-            
-            <div class="header-titles">
-                <h1>Quirk+ Physics Conference</h1>
-                <p class="subtitle">Organised by students, for students</p>
-                <p class="lead">A national undergraduate physics conference for the UK and Ireland</p>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html" aria-label="Quirk+ Physics Conference, home">
+                <img src="assets/Logos/QUIRK_COLOUR.png" alt="Quirk+ Logo" class="header-logo">
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="programme.html" aria-current="page">About Us</a>
+                <a href="speakers.html">Speakers</a>
+                <a href="sponsors.html">Partner with Us</a>
+                <a href="gallery.html">Past Editions</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+                <a class="nav-cta" href="https://cmt3.research.microsoft.com/QUIRK2027/" target="_blank" rel="noopener noreferrer">Submit Abstract</a>
+            </nav>
         </div>
-        
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Home</a>
-            <a href="programme.html" class="active">About Us</a>
-            <a href="speakers.html">Speakers</a>
-            <a href="sponsors.html">Partner with Us</a>
-            <a href="gallery.html">Past Editions</a>
-            <a href="faq.html">FAQ</a>
-        </nav>
-        
-        <!-- Open Graph / Social Media Meta Tags -->
-        <meta property="og:title" content="Quirk+ Physics Conference 2027">
-        <meta property="og:description" content="The UK and Ireland's largest student-led undergraduate physics conference. Join 1,000+ delegates in London.">
-        <meta property="og:image" content="https://quirkplus.co.uk/assets/images/quirkgroup_2.png">
-        <meta property="og:url" content="https://quirkplus.co.uk/">
-        <meta property="og:type" content="website">
+        <div class="colour-rule" aria-hidden="true"><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-yellow"></span></div>
     </header>
+    <div class="page-head">
+        <div class="wrap">
+            <p class="page-name">About Us</p>
+            <h1>Quirk+ Physics Conference</h1>
+            <p class="subtitle">Organised by students, for students</p>
+            <p class="lead">A national undergraduate physics conference for the UK and Ireland</p>
+        </div>
+    </div>
+    <main id="main">
+        <section id="history" class="history">
+            <div class="wrap">
+                <div class="section-head"><h2>Our History</h2></div>
 
-    <main>
-        
-        <section id="history" class="history-content clearfix">
-            <h2>Our History</h2>
-            
-            <p>While the modern iteration of our coalition is new, the spirit of connecting young physicists across borders has deep roots. As early as 1994, an initiative known as NEXUS (The Network of Student Physics Societies) was created to encourage communication and co-operation between young physicists at Universities and Colleges in the UK and Ireland. Functioning as the student section of the Institute of Physics, NEXUS laid the foundational groundwork for national student collaboration. Decades later, this identical drive for unity inspired the creation of QUIRK+.</p>
+                <div class="prose wide-prose">
+                    <p>While the modern iteration of our coalition is new, the spirit of connecting young physicists across borders has deep roots. As early as 1994, an initiative known as NEXUS (The Network of Student Physics Societies) was created to encourage communication and co-operation between young physicists at Universities and Colleges in the UK and Ireland. Functioning as the student section of the Institute of Physics, NEXUS laid the foundational groundwork for national student collaboration. Decades later, this identical drive for unity inspired the creation of QUIRK+.</p>
+                </div>
 
-            <figure class="history-image-right">
-                <img src="assets/images/quirk2025group.jpg" alt="The original 2025 QUIRK cohort">
-                <figcaption class="history-caption">The founding cohort at the inaugural 2025 London Universities Physics Conference.</figcaption>
-            </figure>
-            
-            <p>QUIRK+ began as the London Universities Physics Conference in 2025, an initiative founded by Elias Fink and Hamza Mian, consisting of the committees of Queen Mary University of London, University College London, Imperial College London, Royal Holloway University of London, and King's College London. It was a brief get-together in the Blackett Laboratory with guest lectures and informal networking over pizza. Students loved the early career networking and meeting with peers across London.</p>
+                <div class="split history-row">
+                    <div class="prose">
+                        <p>QUIRK+ began as the London Universities Physics Conference in 2025, an initiative founded by Elias Fink and Hamza Mian, consisting of the committees of Queen Mary University of London, University College London, Imperial College London, Royal Holloway University of London, and King's College London. It was a brief get-together in the Blackett Laboratory with guest lectures and informal networking over pizza. Students loved the early career networking and meeting with peers across London.</p>
 
-            <p>The conference was a success, and word quickly spread. By mid-2025, the "Physics Societies" of QUIRK (an acronym of the 5 founding members) expanded into the University of Cambridge, Surrey, Southampton, Bath, Oxford University, and to two foreign observers in the physics societies of the Swiss Federal Technology Institute of Lausanne (EPFL) and Technical University of Munich (TUM).</p>
-            
-            <figure class="history-image-left">
-                <img src="assets/images/elias_ziyaad_jenny_hamza_jana.jpg" alt="The main 2026 organising committee">
-                <figcaption class="history-caption">The 2026 QUIRK+ organising committee.<br>(Top to bottom: Elias, Hamza, Jana, Ziyaad, Jenny)</figcaption>
-            </figure>
-            
-            <p>In 2026, we hosted the inaugural QUIRK+ conference in Bush House (KCL). Over 500 participants, speakers, volunteers, and sponsors turned up.</p>
+                        <p>The conference was a success, and word quickly spread. By mid-2025, the "Physics Societies" of QUIRK (an acronym of the 5 founding members) expanded into the University of Cambridge, Surrey, Southampton, Bath, Oxford University, and to two foreign observers in the physics societies of the Swiss Federal Technology Institute of Lausanne (EPFL) and Technical University of Munich (TUM).</p>
+                    </div>
+                    <figure class="figure">
+                        <img src="assets/images/quirk2025group.jpg" alt="The original 2025 QUIRK cohort">
+                        <figcaption>The founding cohort at the inaugural 2025 London Universities Physics Conference.</figcaption>
+                    </figure>
+                </div>
 
-            <p>We then hosted Part II at the Ray Dolby Centre on February 14th, 2026, with our annual dinner for speakers and sponsors subsequently held at Selwyn College.</p>
+                <div class="split reverse history-row">
+                    <figure class="figure">
+                        <img src="assets/images/elias_ziyaad_jenny_hamza_jana.jpg" alt="The main 2026 organising committee">
+                        <figcaption>The 2026 QUIRK+ organising committee.<br>(Top to bottom: Elias, Hamza, Jana, Ziyaad, Jenny)</figcaption>
+                    </figure>
+                    <div class="prose">
+                        <p>In 2026, we hosted the inaugural QUIRK+ conference in Bush House (KCL). Over 500 participants, speakers, volunteers, and sponsors turned up.</p>
 
-            <p>Ahead of the 2027 edition, we have multiple new universities joining us from across the UK & Ireland, giving our group a new name: the <strong>"British and Irish Physics Societies"</strong>. We aim to have over 1000 people at our next event.</p>
+                        <p>We then hosted Part II at the Ray Dolby Centre on February 14th, 2026, with our annual dinner for speakers and sponsors subsequently held at Selwyn College.</p>
 
-            <p>All in all, QUIRK+ serves as a way for students and young professionals to network and present their research on a nationally-renowned stage in front of hundreds of peers.</p>
+                        <p>Ahead of the 2027 edition, we have multiple new universities joining us from across the UK &amp; Ireland, giving our group a new name: the <strong>"British and Irish Physics Societies"</strong>. We aim to have over 1000 people at our next event.</p>
+
+                        <p>All in all, QUIRK+ serves as a way for students and young professionals to network and present their research on a nationally-renowned stage in front of hundreds of peers.</p>
+                    </div>
+                </div>
+            </div>
         </section>
-
 
         <section id="institutions">
-            <h2>Participating Institutions</h2>
-            
-            <div class="abstract">
-                <p>Quirk+ brings together physics students, researchers, and academic professionals from leading institutions across the United Kingdom, Ireland, and select international observer programs. Our collaborative network is the foundation of the conference.</p>
-            </div>
+            <div class="wrap">
+                <div class="section-head"><h2>Participating Institutions</h2></div>
 
-<div class="directory-section">
-                <h3>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</h3>
-                <ul class="academic-list uni-list split">
-                    <li>Queen Mary University of London</li>
-                    <li>University College London (UCL)</li>
-                    <li>Imperial College London</li>
-                    <li>Royal Holloway</li>
-                    <li>King's College London (KCL)</li>
-                    <li>City St George's, University of London</li>
-                    <li>Cranfield University</li>
-                    <li>Nottingham Trent University (NTU)</li>
-                    <li>University of Bath</li>
-                    <li>University of Bristol</li>
-                    <li>University of Cambridge</li>
-                    <li>University of Exeter</li>
-                    <li>University of Kent</li>
-                    <li>University of Leeds</li>
-                    <li>University of Lincoln</li>
-                    <li>University of Liverpool</li>
-                    <li>University of Manchester</li>
-                    <li>University of Nottingham</li>
-                    <li>University of Oxford</li>
-                    <li>University of Sheffield</li>
-                    <li>University of Southampton</li>
-                    <li>University of Surrey</li>
-                    <li>University of Warwick</li>
-                </ul>
-            </div>
+                <div class="abstract prose">
+                    <p>Quirk+ brings together physics students, researchers, and academic professionals from leading institutions across the United Kingdom, Ireland, and select international observer programs. Our collaborative network is the foundation of the conference.</p>
+                </div>
 
-            <div class="directory-section">
-                <h3>🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</h3>
-                <ul class="academic-list uni-list">
-                    <li>University of Edinburgh</li>
-                    <li>University of St Andrews</li>
-                </ul>
-            </div>
+                <div class="directory-grid">
+                    <div class="directory-section wide">
+                        <h3>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</h3>
+                        <ul class="uni-list two-col">
+                            <li>Queen Mary University of London</li>
+                            <li>University College London (UCL)</li>
+                            <li>Imperial College London</li>
+                            <li>Royal Holloway</li>
+                            <li>King's College London (KCL)</li>
+                            <li>City St George's, University of London</li>
+                            <li>Cranfield University</li>
+                            <li>Nottingham Trent University (NTU)</li>
+                            <li>University of Bath</li>
+                            <li>University of Bristol</li>
+                            <li>University of Cambridge</li>
+                            <li>University of Exeter</li>
+                            <li>University of Kent</li>
+                            <li>University of Leeds</li>
+                            <li>University of Lincoln</li>
+                            <li>University of Liverpool</li>
+                            <li>University of Manchester</li>
+                            <li>University of Nottingham</li>
+                            <li>University of Oxford</li>
+                            <li>University of Sheffield</li>
+                            <li>University of Southampton</li>
+                            <li>University of Surrey</li>
+                            <li>University of Warwick</li>
+                        </ul>
+                    </div>
 
-            <div class="directory-section">
-                <h3>🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales</h3>
-                <ul class="academic-list uni-list">
-                    <li>University of Cardiff</li>
-                </ul>
-            </div>
+                    <div class="directory-col">
+                        <div class="directory-section">
+                            <h3>🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</h3>
+                            <ul class="uni-list">
+                                <li>University of Edinburgh</li>
+                                <li>University of St Andrews</li>
+                            </ul>
+                        </div>
 
-            <div class="directory-section">
-                <h3>☘️ Ireland</h3>
-                <ul class="academic-list uni-list">
-                    <li>Maynooth University</li>
-                    <li>Trinity College Dublin</li>
-                    <li>University College Cork (UCC)</li>
-                    <li>University College Dublin (UCD)</li>
-                </ul>
-            </div>
+                        <div class="directory-section">
+                            <h3>🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales</h3>
+                            <ul class="uni-list">
+                                <li>University of Cardiff</li>
+                            </ul>
+                        </div>
 
-            <div class="directory-section">
-                <h3>🌍 International Observers</h3>
-                <ul class="academic-list uni-list">
-                    <li>EPFL (Switzerland)</li>
-                    <li>Young Physicist’s Forum (Switzerland)</li>
-                    <li>ZaPF (Germany)</li>
-                </ul>
+                        <div class="directory-section">
+                            <h3>☘️ Ireland</h3>
+                            <ul class="uni-list">
+                                <li>Maynooth University</li>
+                                <li>Trinity College Dublin</li>
+                                <li>University College Cork (UCC)</li>
+                                <li>University College Dublin (UCD)</li>
+                            </ul>
+                        </div>
+
+                        <div class="directory-section">
+                            <h3>🌍 International Observers</h3>
+                            <ul class="uni-list">
+                                <li>EPFL (Switzerland)</li>
+                                <li>Young Physicist’s Forum (Switzerland)</li>
+                                <li>ZaPF (Germany)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Keeping the sponsor global to all pages -->
         <section class="sponsors-section">
-            <h2>Supported By</h2>
-            <div class="sponsor-grid">
-                <a href="https://www.quantinuum.com/" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/Logos/quantinuum-logo_horizontal_black.png" alt="Quantinuum Logo" class="sponsor-logo">
-                </a>
-                <a href="https://www.iop.org/" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/Logos/IOP_Logo.png" alt="Institute of Physics Logo" class="sponsor-logo">
-                </a>
+            <div class="wrap">
+                <h2>Supported By</h2>
+                <div class="sponsor-grid">
+                    <a href="https://www.quantinuum.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/Logos/quantinuum-logo_horizontal_black.png" alt="Quantinuum Logo" class="sponsor-logo">
+                    </a>
+                    <a href="https://www.iop.org/" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/Logos/IOP_Logo.png" alt="Institute of Physics Logo" class="sponsor-logo">
+                    </a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="contact-info">
-            <strong>Contact:</strong> <a href="mailto:info@quirkplus.co.uk">info@quirkplus.co.uk</a> <span class="divider">|</span> 
-            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/quirk-plus/" target="_blank" rel="noopener noreferrer">Quirk+ Official</a>
-        </div>
-        
-        <div class="footer-legal">
-            <p>© 2026 British and Irish Physics Societies. Organised collaboratively by participating universities.</p>
-            <p class="disclaimer"><strong>Disclaimer:</strong> BIPS is a voluntary unincorporated association. It is expressly understood that membership belongs solely to the student society, and BIPS claims no legal or administrative affiliation with the parent universities themselves.</p>
+    <footer class="site-footer">
+        <div class="colour-rule" aria-hidden="true"><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-yellow"></span></div>
+        <div class="wrap">
+            <div class="footer-top">
+                <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="footer-logo">
+                <div class="contact-info">
+                    <span class="contact-item"><strong>Contact:</strong> <a href="mailto:info@quirkplus.co.uk">info@quirkplus.co.uk</a></span> <span class="divider">|</span>
+                    <span class="contact-item"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/quirk-plus/" target="_blank" rel="noopener noreferrer">Quirk+ Official</a></span>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <a href="index.html">Home</a>
+                <a href="programme.html">About Us</a>
+                <a href="speakers.html">Speakers</a>
+                <a href="sponsors.html">Partner with Us</a>
+                <a href="gallery.html">Past Editions</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="footer-legal">
+                <p>&copy; 2026 British and Irish Physics Societies. Organised collaboratively by participating universities.</p>
+                <p class="disclaimer"><strong>Disclaimer:</strong> BIPS is a voluntary unincorporated association. It is expressly understood that membership belongs solely to the student society, and BIPS claims no legal or administrative affiliation with the parent universities themselves.</p>
+            </div>
         </div>
     </footer>
 
+    <script src="script.js" defer></script>
 </body>
 </html>
