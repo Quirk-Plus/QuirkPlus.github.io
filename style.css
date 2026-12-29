@@ -557,3 +557,162 @@ details[open] summary { color: var(--blue); }
     .page-head-vector { gap: 1rem; }
     .site-nav.is-open { max-height: calc(100vh - 72px); overflow-y: auto; }
 }
+
+/* ---------- Registration page ---------- */
+.site-nav { gap: 1.25rem; }
+@media (max-width: 1220px) and (min-width: 1081px) {
+    .nav-wrap { gap: 1rem; }
+    .site-nav { gap: 0.75rem; }
+    .site-nav a { font-size: 0.88rem; }
+}
+
+.day-action { margin: 1.25rem 0 0 0; }
+
+.reg-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+.reg-card {
+    border: 1px solid var(--ink);
+    border-top: 5px solid var(--red);
+    background: var(--surface);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: none;
+}
+.reg-card-warwick { border-top-color: var(--blue); }
+.reg-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.1rem;
+}
+.reg-card .day-no {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.22rem 0.55rem;
+    background: var(--ink);
+    color: #ffffff;
+}
+.reg-card-warwick .day-no { background: var(--blue); }
+.reg-badge {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.5rem;
+    border: 1px solid var(--green);
+    color: var(--ink);
+    background: var(--surface-alt);
+}
+.reg-card h3 { font-size: 1.75rem; margin: 0 0 0.35rem 0; }
+.reg-date {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    color: var(--ink);
+    margin: 0 0 1.1rem 0;
+}
+.reg-meta {
+    margin: 0 0 1.15rem 0;
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    gap: 0.55rem;
+}
+.reg-meta div {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: baseline;
+}
+.reg-meta dt {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+.reg-meta dd {
+    margin: 0;
+    font-size: 0.98rem;
+    color: var(--text);
+}
+.reg-desc {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+    margin: 0 0 1.5rem 0;
+    flex-grow: 1;
+}
+.reg-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+.reg-actions .btn { width: 100%; text-align: center; }
+.reg-secondary-link {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--blue);
+}
+.reg-secondary-link:hover { color: var(--ink); }
+
+.reg-note {
+    margin-top: 1.5rem;
+    padding: 1.1rem 1.35rem;
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--yellow);
+}
+.reg-note p { margin: 0; font-size: 0.98rem; }
+
+.reg-sidebar { display: grid; gap: 1.25rem; }
+.reg-info-box {
+    border: 1px solid var(--ink);
+    background: var(--surface);
+    padding: 1.6rem;
+}
+.reg-info-box-alt {
+    border-color: var(--line);
+    background: var(--surface-alt);
+}
+.reg-info-box h3 { font-size: 1.3rem; margin-bottom: 0.65rem; }
+.reg-info-box p { font-size: 0.98rem; margin-bottom: 0.95rem; }
+.reg-info-box p:last-of-type { margin-bottom: 1.15rem; }
+
+@media (max-width: 860px) {
+    .reg-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+    .reg-card { padding: 1.4rem; }
+    .reg-meta div { grid-template-columns: 1fr; gap: 0.15rem; }
+}
+
+/* Registration posters */
+.reg-poster {
+    margin: 0 auto 1.25rem;
+    width: 100%;
+    max-width: 420px;
+    padding: 0;
+    box-shadow: none;
+}
+.reg-poster > a { display: block; }
+.reg-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background: var(--surface);
+    border: 1px solid var(--ink);
+    border-radius: 0;
+    box-shadow: none;
+}
