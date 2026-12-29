@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="style.css?v=202703">
+    <link rel="stylesheet" href="style.css?v=202706">
 
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="Quirk+ Physics Conference 2027">
@@ -31,12 +31,11 @@
             </button>
             <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
                 <a href="index.html">Home</a>
-                <a href="programme.html" aria-current="page">About Us</a>
+                <a href="programme.html" class="active" aria-current="page">About Us</a>
                 <a href="register.html">Register</a>
-                <a href="speakers.html">Speakers</a>
                 <a href="sponsors.html">Partner with Us</a>
                 <a href="gallery.html">Past Editions</a>
-                <a href="faq.html">FAQ</a>
+                <a href="news.html">News</a>
                 <a href="contact.html">Contact Us</a>
                 <a class="nav-cta" href="https://cmt3.research.microsoft.com/QUIRK2027/" target="_blank" rel="noopener noreferrer">Submit Abstract</a>
             </nav>
@@ -45,10 +44,15 @@
     </header>
     <div class="page-head">
         <div class="wrap">
-            <p class="page-name">About Us</p>
-            <h1>Quirk+ Physics Conference</h1>
-            <p class="subtitle">Organised by students, for students</p>
-            <p class="lead">A national undergraduate physics conference for the UK and Ireland</p>
+            <div class="page-head-bips">
+                <div>
+                    <p class="page-name">About Us</p>
+                    <h1>British and Irish Physics Societies (BIPS)</h1>
+                    <p class="subtitle">A federation of British and Irish university physics societies</p>
+                    <p class="lead">Connecting student physics societies across the UK and Ireland, and organising QUIRK+, our flagship annual conference.</p>
+                </div>
+                <img src="assets/Logos/BIPS_COLOUR.png" alt="British and Irish Physics Societies (BIPS) Logo" class="page-head-bips-logo">
+            </div>
         </div>
     </div>
     <main id="main">
@@ -57,7 +61,8 @@
                 <div class="section-head"><h2>Our History</h2></div>
 
                 <div class="prose wide-prose">
-                    <p>While the modern iteration of our coalition is new, the spirit of connecting young physicists across borders has deep roots. As early as 1994, an initiative known as NEXUS (The Network of Student Physics Societies) was created to encourage communication and co-operation between young physicists at Universities and Colleges in the UK and Ireland. Functioning as the student section of the Institute of Physics, NEXUS laid the foundational groundwork for national student collaboration. Decades later, this identical drive for unity inspired the creation of QUIRK+.</p>
+                    <p>The <strong>British and Irish Physics Societies (BIPS)</strong> is a student-led federation of university physics societies across the United Kingdom and Ireland, with <strong>QUIRK+</strong> as our flagship annual conference. We share a collaborative, student-run ethos with peer European physics student federations such as <strong>ZaPF</strong> in Germany and the <strong>YPF</strong> (Young Physicists' Forum) in Switzerland, working to keep undergraduate physics connected across universities and borders.</p>
+                    <p>While the modern iteration of our federation is new, the spirit of connecting young physicists across borders has deep roots. As early as 1994, an initiative known as NEXUS (The Network of Student Physics Societies) was created to encourage communication and co-operation between young physicists at Universities and Colleges in the UK and Ireland. Functioning as the student section of the Institute of Physics, NEXUS laid the foundational groundwork for national student collaboration. Decades later, this identical drive for unity inspired the creation of QUIRK+.</p>
                 </div>
 
                 <div class="split history-row">
@@ -186,7 +191,14 @@
         <div class="colour-rule" aria-hidden="true"><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-yellow"></span></div>
         <div class="wrap">
             <div class="footer-top">
-                <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="footer-logo">
+                <div class="footer-brand-block">
+                    <div class="footer-brand-lockup">
+                        <img src="assets/Logos/BIPS_COLOUR_WHITE.png" alt="British and Irish Physics Societies (BIPS) Logo" class="footer-bips-logo">
+                        <span class="footer-brand-sep" aria-hidden="true"></span>
+                        <img src="assets/Logos/QUIRK_COLOUR_WHITE.png" alt="Quirk+ Logo" class="footer-logo">
+                    </div>
+                    <p class="footer-org-tagline">British and Irish Physics Societies (BIPS) | Organisers of QUIRK+, our flagship physics conference</p>
+                </div>
                 <div class="contact-info">
                     <span class="contact-item"><strong>Contact:</strong> <a href="mailto:info@quirkplus.co.uk">info@quirkplus.co.uk</a></span> <span class="divider">|</span>
                     <span class="contact-item"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/quirk-plus/" target="_blank" rel="noopener noreferrer">Quirk+ Official</a></span>
@@ -194,12 +206,11 @@
             </div>
             <nav class="footer-nav" aria-label="Footer Navigation">
                 <a href="index.html">Home</a>
-                <a href="programme.html">About Us</a>
+                <a href="programme.html" class="active" aria-current="page">About Us</a>
                 <a href="register.html">Register</a>
-                <a href="speakers.html">Speakers</a>
                 <a href="sponsors.html">Partner with Us</a>
                 <a href="gallery.html">Past Editions</a>
-                <a href="faq.html">FAQ</a>
+                <a href="news.html">News</a>
                 <a href="contact.html">Contact Us</a>
             </nav>
             <div class="footer-legal">
