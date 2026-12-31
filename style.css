@@ -1465,6 +1465,7 @@ details[open] summary { color: var(--blue); }
     background: var(--ink);
 }
 .soc-region-england .soc-swatch { background: var(--red); }
+.soc-region-founders .soc-swatch { background: var(--ink); }
 .soc-region-scotland .soc-swatch { background: var(--blue); }
 .soc-region-wales .soc-swatch { background: var(--yellow); }
 .soc-region-ireland .soc-swatch { background: var(--green); }
@@ -1497,10 +1498,58 @@ details[open] summary { color: var(--blue); }
     border-top: 4px solid var(--ink);
 }
 .soc-region-england .soc-card { border-top-color: var(--red); }
+.soc-region-founders .soc-card {
+    border-color: var(--ink);
+    border-top: 4px solid var(--ink);
+}
 .soc-region-scotland .soc-card { border-top-color: var(--blue); }
 .soc-region-wales .soc-card { border-top-color: var(--yellow); }
 .soc-region-ireland .soc-card { border-top-color: var(--green); }
 .soc-region-international .soc-card { border-top-color: var(--ink); }
+
+.soc-founder-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.soc-logo-frame {
+    width: 68px;
+    height: 68px;
+    flex: 0 0 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+}
+.soc-logo-frame-dark {
+    background: #000000;
+    border-color: #000000;
+    padding: 3px;
+}
+.soc-logo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.soc-founder-meta {
+    min-width: 0;
+}
+.soc-founder-meta .soc-tag {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+}
+.soc-founder-meta .soc-name {
+    margin: 0.25rem 0 0 0;
+}
+.soc-founders-note {
+    margin: -0.65rem 0 1.35rem 0;
+    font-size: 0.94rem;
+    color: var(--text-muted);
+}
 
 .soc-card:hover {
     border-color: var(--ink);
